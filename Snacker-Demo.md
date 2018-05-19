@@ -1,5 +1,7 @@
 Welcome to the Snacker wiki!
 
+[Snacker-Demo-Video](https://github.com/sunilmishra/Snacker/blob/master/snacker-demo.webm)
+
 **# Create Default Snacker message:**
 
 ```
